@@ -7,16 +7,20 @@
 
 ## Chat logs
 
-Fill this part yourself. At the end of each chat that shaped the work (up to 3), paste the AI log prompt, then paste the reply below and fill in the Stage line. Read it once and fix anything it got wrong.
-
-Block 1
-
-Tool:
-Stage:
-Used for:
+Tool: Claude (Claude Sonnet 5.5, claude.ai chat)
+Stage: Stage 1 to Stage 3 (cleaning and framing, fact base and assistant, testing and memo)
+Used for: Getting the BigBasket cancellation capstone built from the brief: cleaning, SQL, fact sheet, assistant instructions, testing and memo.
 My key prompts:
+You are a senior data analyst with 10+ years of experience in SQL and retail operations.
+Task: complete the BigBasket cancellation capstone using the attached brief and data.
+Constraints: use only the data provided; state every assumption; show each number with its source query; write in plain, human language with no em dashes.
+Output: the repo files listed in the brief, with every figure reconciled to the clean order count.
+If anything is missing or unclear, ask me before guessing.
 What you gave:
-Corrections:
+1. Said the capstone could not be finished honestly because the script was cut off in the screenshots, asked for the full script, and gave an untested first draft of the SQL.
+2. Built the cleaning scripts, SQL queries and the framing, assistant, testing and memo files, with the 17 test replies written by hand and labelled MANUAL.
+3. Asked for the text of generate_data.py, then ran it and produced the full set of repo files with real numbers.
+Corrections: None
 
 ## One catch
 
