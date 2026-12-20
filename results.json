@@ -1,0 +1,52 @@
+{
+ "rows": {
+  "raw": 1621,
+  "duplicates_removed": 21,
+  "quarantined": 13,
+  "clean": 1587
+ },
+ "control": {
+  "orders": 1587,
+  "delivered": 1425,
+  "cancelled": 162,
+  "rate_pct": 10.2,
+  "delivered_revenue_inr": 1249809,
+  "mean_order_value": 871.64,
+  "median_order_value": 596
+ },
+ "period1": {
+  "orders": 700,
+  "cancelled": 41,
+  "rate_pct": 5.9,
+  "value_lost_inr": 34250,
+  "delivered_revenue_inr": 571318
+ },
+ "period2": {
+  "orders": 887,
+  "cancelled": 121,
+  "rate_pct": 13.6,
+  "value_lost_inr": 99236,
+  "delivered_revenue_inr": 678491
+ },
+ "never_ordered": {
+  "not_in": 0,
+  "corrected": 47
+ },
+ "high_spenders": {
+  "average_inr": 3149.15,
+  "customers_above": 159
+ },
+ "stores_above_company_rate": [
+  "Vijayawada Central",
+  "Visakhapatnam MVP Colony",
+  "Gachibowli Hub",
+  "Banjara Hills Hub"
+ ],
+ "facts": 27,
+ "tests": {
+  "prompts": 17,
+  "v1_pass": 17,
+  "v2_pass_on_rerun": 8,
+  "rerun": 8
+ }
+}
